@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ra Bell — Projects &amp; Guides</title>
+  <meta name="description" content="Public guides, prototypes, and technical documentation by Ra Bell." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #cbd5e1;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f4c81;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: 3.5rem 1.25rem;
+    }
+    header {
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+    }
+    h1 {
+      font-size: 1.85rem;
+      margin: 0 0 0.4rem;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+    }
+    .project-card {
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem 1.4rem;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease;
+    }
+    .project-card:hover,
+    .project-card:focus-visible {
+      border-color: var(--accent);
+    }
+    .project-card h2 {
+      font-size: 1.2rem;
+      margin: 0 0 0.4rem;
+      color: var(--accent);
+    }
+    .project-card p {
+      margin: 0 0 0.75rem;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+    .meta {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    footer {
+      margin-top: 3rem;
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Ra Bell</h1>
+      <p class="subtitle">Cybersecurity &amp; Software Engineering — Melbourne, Australia</p>
+    </header>
+
+    <section aria-label="Featured guides">
+      <a class="project-card" href="/capstone-liaison/">
+        <h2>Capstone Liaison &rarr;</h2>
+        <p>Copy-paste multi-agent triage protocol designed for RMIT students. Includes a plain-language how-to guide and starter prompt templates to fork.</p>
+        <span class="meta">Read the guide &amp; grab templates &rarr;</span>
+      </a>
+    </section>
+
+    <footer>
+      <a href="https://github.com/s4179001">GitHub (@s4179001)</a>
+    </footer>
+  </main>
+</body>
+</html>
